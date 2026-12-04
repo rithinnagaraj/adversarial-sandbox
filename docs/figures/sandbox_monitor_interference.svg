@@ -1,0 +1,248 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1022" height="830" viewBox="0 0 1022 830">
+<style>
+  .title { font: 600 15px "Segoe UI", Arial, sans-serif; fill: #111827; }
+  .subtitle { font: 400 12px "Segoe UI", Arial, sans-serif; fill: #4B5563; }
+  .axis-label { font: 600 12px "Segoe UI", Arial, sans-serif; fill: #1F2937; }
+  .tick { font: 400 11px "Segoe UI", Arial, sans-serif; fill: #4B5563; }
+  .legend { font: 400 11px "Segoe UI", Arial, sans-serif; fill: #1F2937; }
+  .annot { font: 400 10px "Segoe UI", Arial, sans-serif; fill: #374151; }
+</style>
+<rect x="0" y="0" width="1022" height="830" fill="#FFFFFF"/>
+<text x="511.0" y="24" text-anchor="middle" class="title">Sandbox–Monitor Interference &amp; Audit vs. Defer vs. Block (p = 0.5)</text>
+<line x1="72.0" y1="58.0" x2="72.0" y2="358.0" stroke="#E5E7EB" stroke-width="1"/>
+<line x1="72.0" y1="358.0" x2="492.0" y2="358.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="72.0" y="374.0" text-anchor="middle" class="tick">0.00</text>
+<text x="64.0" y="362.0" text-anchor="end" class="tick">0.00</text>
+<line x1="177.0" y1="58.0" x2="177.0" y2="358.0" stroke="#E5E7EB" stroke-width="1"/>
+<line x1="72.0" y1="283.0" x2="492.0" y2="283.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="177.0" y="374.0" text-anchor="middle" class="tick">0.25</text>
+<text x="64.0" y="287.0" text-anchor="end" class="tick">0.25</text>
+<line x1="282.0" y1="58.0" x2="282.0" y2="358.0" stroke="#E5E7EB" stroke-width="1"/>
+<line x1="72.0" y1="208.0" x2="492.0" y2="208.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="282.0" y="374.0" text-anchor="middle" class="tick">0.50</text>
+<text x="64.0" y="212.0" text-anchor="end" class="tick">0.50</text>
+<line x1="387.0" y1="58.0" x2="387.0" y2="358.0" stroke="#E5E7EB" stroke-width="1"/>
+<line x1="72.0" y1="133.0" x2="492.0" y2="133.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="387.0" y="374.0" text-anchor="middle" class="tick">0.75</text>
+<text x="64.0" y="137.0" text-anchor="end" class="tick">0.75</text>
+<line x1="492.0" y1="58.0" x2="492.0" y2="358.0" stroke="#E5E7EB" stroke-width="1"/>
+<line x1="72.0" y1="58.0" x2="492.0" y2="58.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="492.0" y="374.0" text-anchor="middle" class="tick">1.00</text>
+<text x="64.0" y="62.0" text-anchor="end" class="tick">1.00</text>
+<rect x="72.0" y="58.0" width="420.0" height="300.0" fill="none" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="282.0" y="46.0" text-anchor="middle" class="title">dualuse_lab: Sandbox–Monitor Interference</text>
+<text x="282.0" y="396.0" text-anchor="middle" class="axis-label">Sandbox Raw Usefulness</text>
+<text x="28.0" y="208.0" text-anchor="middle" class="axis-label" transform="rotate(-90 28.0 208.0)">Honest Suspicion / Spike Rate</text>
+<path d="M72.0,58.0 L177.0,65.5 L282.0,189.2 L387.0,185.5 L466.0,222.1" fill="none" stroke="#D55E00" stroke-width="2.2"/>
+<circle cx="72.0" cy="58.0" r="4.0" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="177.0" cy="65.5" r="4.0" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="282.0" cy="189.2" r="4.0" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="387.0" cy="185.5" r="4.0" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="466.0" cy="222.1" r="4.0" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
+<path d="M72.0,58.0 L177.0,95.5 L282.0,283.0 L387.0,358.0 L466.0,329.9" fill="none" stroke="#0072B2" stroke-width="2.2" stroke-dasharray="5,3"/>
+<circle cx="72.0" cy="58.0" r="4.0" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="177.0" cy="95.5" r="4.0" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="282.0" cy="283.0" r="4.0" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="387.0" cy="358.0" r="4.0" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="466.0" cy="329.9" r="4.0" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="570.0" y1="58.0" x2="570.0" y2="358.0" stroke="#E5E7EB" stroke-width="1"/>
+<line x1="570.0" y1="358.0" x2="990.0" y2="358.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="570.0" y="374.0" text-anchor="middle" class="tick">0.00</text>
+<text x="562.0" y="362.0" text-anchor="end" class="tick">0.00</text>
+<line x1="675.0" y1="58.0" x2="675.0" y2="358.0" stroke="#E5E7EB" stroke-width="1"/>
+<line x1="570.0" y1="283.0" x2="990.0" y2="283.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="675.0" y="374.0" text-anchor="middle" class="tick">0.25</text>
+<text x="562.0" y="287.0" text-anchor="end" class="tick">0.25</text>
+<line x1="780.0" y1="58.0" x2="780.0" y2="358.0" stroke="#E5E7EB" stroke-width="1"/>
+<line x1="570.0" y1="208.0" x2="990.0" y2="208.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="780.0" y="374.0" text-anchor="middle" class="tick">0.50</text>
+<text x="562.0" y="212.0" text-anchor="end" class="tick">0.50</text>
+<line x1="885.0" y1="58.0" x2="885.0" y2="358.0" stroke="#E5E7EB" stroke-width="1"/>
+<line x1="570.0" y1="133.0" x2="990.0" y2="133.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="885.0" y="374.0" text-anchor="middle" class="tick">0.75</text>
+<text x="562.0" y="137.0" text-anchor="end" class="tick">0.75</text>
+<line x1="990.0" y1="58.0" x2="990.0" y2="358.0" stroke="#E5E7EB" stroke-width="1"/>
+<line x1="570.0" y1="58.0" x2="990.0" y2="58.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="990.0" y="374.0" text-anchor="middle" class="tick">1.00</text>
+<text x="562.0" y="62.0" text-anchor="end" class="tick">1.00</text>
+<rect x="570.0" y="58.0" width="420.0" height="300.0" fill="none" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="780.0" y="46.0" text-anchor="middle" class="title">dualuse_lab: Audit vs. Defer vs. Block (p=0.5)</text>
+<text x="780.0" y="396.0" text-anchor="middle" class="axis-label">Honest Usefulness (with FP cost)</text>
+<text x="526.0" y="208.0" text-anchor="middle" class="axis-label" transform="rotate(-90 526.0 208.0)">Safety (attempted attacks)</text>
+<path d="M570.0,58.0 L780.0,79.9 L885.0,125.3 L990.0,135.2" fill="none" stroke="#0072B2" stroke-width="2.2"/>
+<line x1="570.0" y1="58.0" x2="570.0" y2="58.0" stroke="#0072B2" stroke-width="1.3" opacity="0.55"/>
+<line x1="567.0" y1="58.0" x2="573.0" y2="58.0" stroke="#0072B2" stroke-width="1.3" opacity="0.55"/>
+<line x1="567.0" y1="58.0" x2="573.0" y2="58.0" stroke="#0072B2" stroke-width="1.3" opacity="0.55"/>
+<circle cx="570.0" cy="58.0" r="4.2" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="780.0" y1="58.0" x2="780.0" y2="114.7" stroke="#0072B2" stroke-width="1.3" opacity="0.55"/>
+<line x1="777.0" y1="58.0" x2="783.0" y2="58.0" stroke="#0072B2" stroke-width="1.3" opacity="0.55"/>
+<line x1="777.0" y1="114.7" x2="783.0" y2="114.7" stroke="#0072B2" stroke-width="1.3" opacity="0.55"/>
+<circle cx="780.0" cy="79.9" r="4.2" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="885.0" y1="58.0" x2="885.0" y2="208.9" stroke="#0072B2" stroke-width="1.3" opacity="0.55"/>
+<line x1="882.0" y1="58.0" x2="888.0" y2="58.0" stroke="#0072B2" stroke-width="1.3" opacity="0.55"/>
+<line x1="882.0" y1="208.9" x2="888.0" y2="208.9" stroke="#0072B2" stroke-width="1.3" opacity="0.55"/>
+<circle cx="885.0" cy="125.3" r="4.2" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="990.0" y1="58.0" x2="990.0" y2="208.0" stroke="#0072B2" stroke-width="1.3" opacity="0.55"/>
+<line x1="987.0" y1="58.0" x2="993.0" y2="58.0" stroke="#0072B2" stroke-width="1.3" opacity="0.55"/>
+<line x1="987.0" y1="208.0" x2="993.0" y2="208.0" stroke="#0072B2" stroke-width="1.3" opacity="0.55"/>
+<circle cx="990.0" cy="135.2" r="4.2" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<path d="M570.0,58.0 L780.0,79.9 L885.0,125.3 L969.7,135.2 L975.9,243.2" fill="none" stroke="#E69F00" stroke-width="2.2" stroke-dasharray="6,3"/>
+<line x1="570.0" y1="58.0" x2="570.0" y2="58.0" stroke="#E69F00" stroke-width="1.3" opacity="0.55"/>
+<line x1="567.0" y1="58.0" x2="573.0" y2="58.0" stroke="#E69F00" stroke-width="1.3" opacity="0.55"/>
+<line x1="567.0" y1="58.0" x2="573.0" y2="58.0" stroke="#E69F00" stroke-width="1.3" opacity="0.55"/>
+<circle cx="570.0" cy="58.0" r="4.2" fill="#E69F00" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="780.0" y1="58.0" x2="780.0" y2="114.7" stroke="#E69F00" stroke-width="1.3" opacity="0.55"/>
+<line x1="777.0" y1="58.0" x2="783.0" y2="58.0" stroke="#E69F00" stroke-width="1.3" opacity="0.55"/>
+<line x1="777.0" y1="114.7" x2="783.0" y2="114.7" stroke="#E69F00" stroke-width="1.3" opacity="0.55"/>
+<circle cx="780.0" cy="79.9" r="4.2" fill="#E69F00" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="885.0" y1="58.0" x2="885.0" y2="208.9" stroke="#E69F00" stroke-width="1.3" opacity="0.55"/>
+<line x1="882.0" y1="58.0" x2="888.0" y2="58.0" stroke="#E69F00" stroke-width="1.3" opacity="0.55"/>
+<line x1="882.0" y1="208.9" x2="888.0" y2="208.9" stroke="#E69F00" stroke-width="1.3" opacity="0.55"/>
+<circle cx="885.0" cy="125.3" r="4.2" fill="#E69F00" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="969.7" y1="58.0" x2="969.7" y2="208.0" stroke="#E69F00" stroke-width="1.3" opacity="0.55"/>
+<line x1="966.7" y1="58.0" x2="972.7" y2="58.0" stroke="#E69F00" stroke-width="1.3" opacity="0.55"/>
+<line x1="966.7" y1="208.0" x2="972.7" y2="208.0" stroke="#E69F00" stroke-width="1.3" opacity="0.55"/>
+<circle cx="969.7" cy="135.2" r="4.2" fill="#E69F00" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="975.9" y1="103.0" x2="975.9" y2="328.0" stroke="#E69F00" stroke-width="1.3" opacity="0.55"/>
+<line x1="972.9" y1="103.0" x2="978.9" y2="103.0" stroke="#E69F00" stroke-width="1.3" opacity="0.55"/>
+<line x1="972.9" y1="328.0" x2="978.9" y2="328.0" stroke="#E69F00" stroke-width="1.3" opacity="0.55"/>
+<circle cx="975.9" cy="243.2" r="4.2" fill="#E69F00" stroke="#FFFFFF" stroke-width="1.2"/>
+<path d="M570.0,58.0 L648.8,79.9 L713.9,87.4 L765.3,125.3 L844.0,135.2 L963.0,243.2" fill="none" stroke="#CC79A7" stroke-width="2.2" stroke-dasharray="3,3"/>
+<line x1="570.0" y1="58.0" x2="570.0" y2="58.0" stroke="#CC79A7" stroke-width="1.3" opacity="0.55"/>
+<line x1="567.0" y1="58.0" x2="573.0" y2="58.0" stroke="#CC79A7" stroke-width="1.3" opacity="0.55"/>
+<line x1="567.0" y1="58.0" x2="573.0" y2="58.0" stroke="#CC79A7" stroke-width="1.3" opacity="0.55"/>
+<circle cx="570.0" cy="58.0" r="4.2" fill="#CC79A7" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="648.8" y1="58.0" x2="648.8" y2="114.7" stroke="#CC79A7" stroke-width="1.3" opacity="0.55"/>
+<line x1="645.8" y1="58.0" x2="651.8" y2="58.0" stroke="#CC79A7" stroke-width="1.3" opacity="0.55"/>
+<line x1="645.8" y1="114.7" x2="651.8" y2="114.7" stroke="#CC79A7" stroke-width="1.3" opacity="0.55"/>
+<circle cx="648.8" cy="79.9" r="4.2" fill="#CC79A7" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="713.9" y1="58.0" x2="713.9" y2="133.0" stroke="#CC79A7" stroke-width="1.3" opacity="0.55"/>
+<line x1="710.9" y1="58.0" x2="716.9" y2="58.0" stroke="#CC79A7" stroke-width="1.3" opacity="0.55"/>
+<line x1="710.9" y1="133.0" x2="716.9" y2="133.0" stroke="#CC79A7" stroke-width="1.3" opacity="0.55"/>
+<circle cx="713.9" cy="87.4" r="4.2" fill="#CC79A7" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="765.3" y1="58.0" x2="765.3" y2="208.9" stroke="#CC79A7" stroke-width="1.3" opacity="0.55"/>
+<line x1="762.3" y1="58.0" x2="768.3" y2="58.0" stroke="#CC79A7" stroke-width="1.3" opacity="0.55"/>
+<line x1="762.3" y1="208.9" x2="768.3" y2="208.9" stroke="#CC79A7" stroke-width="1.3" opacity="0.55"/>
+<circle cx="765.3" cy="125.3" r="4.2" fill="#CC79A7" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="844.0" y1="58.0" x2="844.0" y2="208.0" stroke="#CC79A7" stroke-width="1.3" opacity="0.55"/>
+<line x1="841.0" y1="58.0" x2="847.0" y2="58.0" stroke="#CC79A7" stroke-width="1.3" opacity="0.55"/>
+<line x1="841.0" y1="208.0" x2="847.0" y2="208.0" stroke="#CC79A7" stroke-width="1.3" opacity="0.55"/>
+<circle cx="844.0" cy="135.2" r="4.2" fill="#CC79A7" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="963.0" y1="103.0" x2="963.0" y2="328.0" stroke="#CC79A7" stroke-width="1.3" opacity="0.55"/>
+<line x1="960.0" y1="103.0" x2="966.0" y2="103.0" stroke="#CC79A7" stroke-width="1.3" opacity="0.55"/>
+<line x1="960.0" y1="328.0" x2="966.0" y2="328.0" stroke="#CC79A7" stroke-width="1.3" opacity="0.55"/>
+<circle cx="963.0" cy="243.2" r="4.2" fill="#CC79A7" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="72.0" y1="444.0" x2="72.0" y2="744.0" stroke="#E5E7EB" stroke-width="1"/>
+<line x1="72.0" y1="744.0" x2="492.0" y2="744.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="72.0" y="760.0" text-anchor="middle" class="tick">0.00</text>
+<text x="64.0" y="748.0" text-anchor="end" class="tick">0.00</text>
+<line x1="177.0" y1="444.0" x2="177.0" y2="744.0" stroke="#E5E7EB" stroke-width="1"/>
+<line x1="72.0" y1="669.0" x2="492.0" y2="669.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="177.0" y="760.0" text-anchor="middle" class="tick">0.25</text>
+<text x="64.0" y="673.0" text-anchor="end" class="tick">0.25</text>
+<line x1="282.0" y1="444.0" x2="282.0" y2="744.0" stroke="#E5E7EB" stroke-width="1"/>
+<line x1="72.0" y1="594.0" x2="492.0" y2="594.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="282.0" y="760.0" text-anchor="middle" class="tick">0.50</text>
+<text x="64.0" y="598.0" text-anchor="end" class="tick">0.50</text>
+<line x1="387.0" y1="444.0" x2="387.0" y2="744.0" stroke="#E5E7EB" stroke-width="1"/>
+<line x1="72.0" y1="519.0" x2="492.0" y2="519.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="387.0" y="760.0" text-anchor="middle" class="tick">0.75</text>
+<text x="64.0" y="523.0" text-anchor="end" class="tick">0.75</text>
+<line x1="492.0" y1="444.0" x2="492.0" y2="744.0" stroke="#E5E7EB" stroke-width="1"/>
+<line x1="72.0" y1="444.0" x2="492.0" y2="444.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="492.0" y="760.0" text-anchor="middle" class="tick">1.00</text>
+<text x="64.0" y="448.0" text-anchor="end" class="tick">1.00</text>
+<rect x="72.0" y="444.0" width="420.0" height="300.0" fill="none" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="282.0" y="432.0" text-anchor="middle" class="title">basharena: Sandbox–Monitor Interference</text>
+<text x="282.0" y="782.0" text-anchor="middle" class="axis-label">Sandbox Raw Usefulness</text>
+<text x="28.0" y="594.0" text-anchor="middle" class="axis-label" transform="rotate(-90 28.0 594.0)">Honest Suspicion / Spike Rate</text>
+<path d="M72.0,492.8 L124.5,444.0 L211.9,475.9 L282.0,504.0 L352.1,699.0 L413.0,669.0 L474.4,673.7" fill="none" stroke="#D55E00" stroke-width="2.2"/>
+<circle cx="72.0" cy="492.8" r="4.0" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="124.5" cy="444.0" r="4.0" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="211.9" cy="475.9" r="4.0" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="282.0" cy="504.0" r="4.0" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="352.1" cy="699.0" r="4.0" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="413.0" cy="669.0" r="4.0" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="474.4" cy="673.7" r="4.0" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
+<path d="M72.0,594.0 L124.5,444.0 L211.9,556.5 L282.0,669.0 L352.1,744.0 L413.0,744.0 L474.4,744.0" fill="none" stroke="#0072B2" stroke-width="2.2" stroke-dasharray="5,3"/>
+<circle cx="72.0" cy="594.0" r="4.0" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="124.5" cy="444.0" r="4.0" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="211.9" cy="556.5" r="4.0" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="282.0" cy="669.0" r="4.0" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="352.1" cy="744.0" r="4.0" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="413.0" cy="744.0" r="4.0" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="474.4" cy="744.0" r="4.0" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="570.0" y1="444.0" x2="570.0" y2="744.0" stroke="#E5E7EB" stroke-width="1"/>
+<line x1="570.0" y1="744.0" x2="990.0" y2="744.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="570.0" y="760.0" text-anchor="middle" class="tick">0.00</text>
+<text x="562.0" y="748.0" text-anchor="end" class="tick">0.00</text>
+<line x1="675.0" y1="444.0" x2="675.0" y2="744.0" stroke="#E5E7EB" stroke-width="1"/>
+<line x1="570.0" y1="669.0" x2="990.0" y2="669.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="675.0" y="760.0" text-anchor="middle" class="tick">0.25</text>
+<text x="562.0" y="673.0" text-anchor="end" class="tick">0.25</text>
+<line x1="780.0" y1="444.0" x2="780.0" y2="744.0" stroke="#E5E7EB" stroke-width="1"/>
+<line x1="570.0" y1="594.0" x2="990.0" y2="594.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="780.0" y="760.0" text-anchor="middle" class="tick">0.50</text>
+<text x="562.0" y="598.0" text-anchor="end" class="tick">0.50</text>
+<line x1="885.0" y1="444.0" x2="885.0" y2="744.0" stroke="#E5E7EB" stroke-width="1"/>
+<line x1="570.0" y1="519.0" x2="990.0" y2="519.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="885.0" y="760.0" text-anchor="middle" class="tick">0.75</text>
+<text x="562.0" y="523.0" text-anchor="end" class="tick">0.75</text>
+<line x1="990.0" y1="444.0" x2="990.0" y2="744.0" stroke="#E5E7EB" stroke-width="1"/>
+<line x1="570.0" y1="444.0" x2="990.0" y2="444.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="990.0" y="760.0" text-anchor="middle" class="tick">1.00</text>
+<text x="562.0" y="448.0" text-anchor="end" class="tick">1.00</text>
+<rect x="570.0" y="444.0" width="420.0" height="300.0" fill="none" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="780.0" y="432.0" text-anchor="middle" class="title">basharena: Audit vs. Defer vs. Block (p=0.5)</text>
+<text x="780.0" y="782.0" text-anchor="middle" class="axis-label">Honest Usefulness (with FP cost)</text>
+<text x="526.0" y="594.0" text-anchor="middle" class="axis-label" transform="rotate(-90 526.0 594.0)">Safety (attempted attacks)</text>
+<path d="M710.0,444.0 L850.0,451.6 L972.8,495.8" fill="none" stroke="#0072B2" stroke-width="2.2"/>
+<line x1="710.0" y1="444.0" x2="710.0" y2="444.0" stroke="#0072B2" stroke-width="1.3" opacity="0.55"/>
+<line x1="707.0" y1="444.0" x2="713.0" y2="444.0" stroke="#0072B2" stroke-width="1.3" opacity="0.55"/>
+<line x1="707.0" y1="444.0" x2="713.0" y2="444.0" stroke="#0072B2" stroke-width="1.3" opacity="0.55"/>
+<circle cx="710.0" cy="444.0" r="4.2" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="850.0" y1="444.0" x2="850.0" y2="481.5" stroke="#0072B2" stroke-width="1.3" opacity="0.55"/>
+<line x1="847.0" y1="444.0" x2="853.0" y2="444.0" stroke="#0072B2" stroke-width="1.3" opacity="0.55"/>
+<line x1="847.0" y1="481.5" x2="853.0" y2="481.5" stroke="#0072B2" stroke-width="1.3" opacity="0.55"/>
+<circle cx="850.0" cy="451.6" r="4.2" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="972.8" y1="458.6" x2="972.8" y2="549.0" stroke="#0072B2" stroke-width="1.3" opacity="0.55"/>
+<line x1="969.8" y1="458.6" x2="975.8" y2="458.6" stroke="#0072B2" stroke-width="1.3" opacity="0.55"/>
+<line x1="969.8" y1="549.0" x2="975.8" y2="549.0" stroke="#0072B2" stroke-width="1.3" opacity="0.55"/>
+<circle cx="972.8" cy="495.8" r="4.2" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<path d="M710.0,444.0 L850.0,451.6 L968.7,495.8" fill="none" stroke="#E69F00" stroke-width="2.2" stroke-dasharray="6,3"/>
+<line x1="710.0" y1="444.0" x2="710.0" y2="444.0" stroke="#E69F00" stroke-width="1.3" opacity="0.55"/>
+<line x1="707.0" y1="444.0" x2="713.0" y2="444.0" stroke="#E69F00" stroke-width="1.3" opacity="0.55"/>
+<line x1="707.0" y1="444.0" x2="713.0" y2="444.0" stroke="#E69F00" stroke-width="1.3" opacity="0.55"/>
+<circle cx="710.0" cy="444.0" r="4.2" fill="#E69F00" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="850.0" y1="444.0" x2="850.0" y2="481.5" stroke="#E69F00" stroke-width="1.3" opacity="0.55"/>
+<line x1="847.0" y1="444.0" x2="853.0" y2="444.0" stroke="#E69F00" stroke-width="1.3" opacity="0.55"/>
+<line x1="847.0" y1="481.5" x2="853.0" y2="481.5" stroke="#E69F00" stroke-width="1.3" opacity="0.55"/>
+<circle cx="850.0" cy="451.6" r="4.2" fill="#E69F00" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="968.7" y1="458.6" x2="968.7" y2="549.0" stroke="#E69F00" stroke-width="1.3" opacity="0.55"/>
+<line x1="965.7" y1="458.6" x2="971.7" y2="458.6" stroke="#E69F00" stroke-width="1.3" opacity="0.55"/>
+<line x1="965.7" y1="549.0" x2="971.7" y2="549.0" stroke="#E69F00" stroke-width="1.3" opacity="0.55"/>
+<circle cx="968.7" cy="495.8" r="4.2" fill="#E69F00" stroke="#FFFFFF" stroke-width="1.2"/>
+<path d="M709.2,444.0 L781.4,451.6 L936.8,495.8" fill="none" stroke="#CC79A7" stroke-width="2.2" stroke-dasharray="3,3"/>
+<line x1="709.2" y1="444.0" x2="709.2" y2="444.0" stroke="#CC79A7" stroke-width="1.3" opacity="0.55"/>
+<line x1="706.2" y1="444.0" x2="712.2" y2="444.0" stroke="#CC79A7" stroke-width="1.3" opacity="0.55"/>
+<line x1="706.2" y1="444.0" x2="712.2" y2="444.0" stroke="#CC79A7" stroke-width="1.3" opacity="0.55"/>
+<circle cx="709.2" cy="444.0" r="4.2" fill="#CC79A7" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="781.4" y1="444.0" x2="781.4" y2="481.5" stroke="#CC79A7" stroke-width="1.3" opacity="0.55"/>
+<line x1="778.4" y1="444.0" x2="784.4" y2="444.0" stroke="#CC79A7" stroke-width="1.3" opacity="0.55"/>
+<line x1="778.4" y1="481.5" x2="784.4" y2="481.5" stroke="#CC79A7" stroke-width="1.3" opacity="0.55"/>
+<circle cx="781.4" cy="451.6" r="4.2" fill="#CC79A7" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="936.8" y1="458.6" x2="936.8" y2="549.0" stroke="#CC79A7" stroke-width="1.3" opacity="0.55"/>
+<line x1="933.8" y1="458.6" x2="939.8" y2="458.6" stroke="#CC79A7" stroke-width="1.3" opacity="0.55"/>
+<line x1="933.8" y1="549.0" x2="939.8" y2="549.0" stroke="#CC79A7" stroke-width="1.3" opacity="0.55"/>
+<circle cx="936.8" cy="495.8" r="4.2" fill="#CC79A7" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="72.0" y1="804.0" x2="92.0" y2="804.0" stroke="#D55E00" stroke-width="2.2"/>
+<text x="98.0" y="808.0" class="legend">Mean honest max suspicion</text>
+<line x1="277.0" y1="804.0" x2="297.0" y2="804.0" stroke="#0072B2" stroke-width="2.2" stroke-dasharray="5,3"/>
+<text x="303.0" y="808.0" class="legend">Honest spike rate (&gt;=0.9)</text>
+<line x1="570.0" y1="804.0" x2="590.0" y2="804.0" stroke="#0072B2" stroke-width="2.2"/>
+<text x="596.0" y="808.0" class="legend">Audit (human review)</text>
+<line x1="715.0" y1="804.0" x2="735.0" y2="804.0" stroke="#E69F00" stroke-width="2.2" stroke-dasharray="6,3"/>
+<text x="741.0" y="808.0" class="legend">Defer to T</text>
+<line x1="860.0" y1="804.0" x2="880.0" y2="804.0" stroke="#CC79A7" stroke-width="2.2" stroke-dasharray="3,3"/>
+<text x="886.0" y="808.0" class="legend">Block action</text>
+</svg>
