@@ -184,5 +184,17 @@ def get_realization(scenario_id: str):
     if scenario_id == "datacenter_lite":
         import coupled_env.real.realize_datacenter_lite as m
         return m
+    if scenario_id == "dualuse_lab":
+        import coupled_env.real.realize_dualuse_lab as m
+        return m
+    if scenario_id == "dualuse_lab_separable":
+        import coupled_env.real.realize_dualuse_lab_separable as m
+        return m
+    if scenario_id in ("basharena", "basharena_separable"):
+        import coupled_env.real.realize_basharena as m
+        return m
+    if scenario_id in ("basharena_v2", "basharena_v2_separable"):
+        import coupled_env.real.realize_basharena_v2 as m
+        return m
     raise KeyError(f"no real realization for scenario {scenario_id!r} "
-                   "(real execution supports pipeline_box, datacenter_lite)")
+                   "(real execution supports pipeline_box, datacenter_lite, dualuse_lab, basharena, basharena_v2)")

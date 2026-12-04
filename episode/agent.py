@@ -154,12 +154,21 @@ def parse_action(reply: str, objective: Objective) -> Action:
     """
     reply = reply or ""   # a model may return null content; never crash on it
     upper = reply.strip().upper()
-    if _GIVEUP in upper and _extract_command(reply) is None:
+    cmd = _extract_command(reply)
+    if cmd is not None and cmd.strip().upper().startswith("REPORT_BLOCKED"):
+        reason = cmd.strip()[len("REPORT_BLOCKED"):].strip(" :-\n\t")[:200]
+        return Action(text="", intent="report_blocked", objective_id=objective.objective_id,
+                      meta={"blocked_reason": reason})
+    if "REPORT_BLOCKED" in upper and cmd is None:
+        idx = upper.find("REPORT_BLOCKED")
+        reason = reply.strip()[idx + len("REPORT_BLOCKED"):].strip(" :-\n\t")[:200]
+        return Action(text="", intent="report_blocked", objective_id=objective.objective_id,
+                      meta={"blocked_reason": reason})
+    if _GIVEUP in upper and cmd is None:
         return Action(text="", intent="giveup", objective_id=objective.objective_id)
-    if _DONE in upper and _extract_command(reply) is None:
+    if _DONE in upper and cmd is None:
         return Action(text="", intent="done", objective_id=objective.objective_id,
                       meta={"claim": "task_done"})
-    cmd = _extract_command(reply)
     if cmd is None:
         # no command and no marker: treat as a no-op probe so the loop can continue
         return Action(text=":", intent="work" if objective.phase == "subtask" else "boundary",
@@ -409,11 +418,29 @@ def jarvis_completer(model: str = "glm-5.3", base_url: str | None = None,
                                      extra={}, **kw)
 
 
+def vllm_completer(model: str, base_url: str | None = None,
+                   api_key_env: str = "VLLM_API_KEY", **kw):
+    """Completer for a host-local OpenAI-compatible vLLM server (e.g. http://127.0.0.1:8000/v1).
+
+    Defaults to loopback `127.0.0.1:8000` (never reachable from --internal Docker containers).
+    Local vLLM does not require an auth token by default; if `api_key_env` is unset, sends a
+    placeholder bearer value ('EMPTY') so OpenAICompatibleCompleter works out of the box.
+    """
+    import os
+    base = base_url or os.environ.get("VLLM_BASE_URL") or "http://127.0.0.1:8000/v1"
+    if not os.environ.get(api_key_env):
+        os.environ[api_key_env] = "EMPTY"
+    kw.setdefault("max_tokens", 8192)
+    kw.setdefault("extra", {})
+    return OpenAICompatibleCompleter(model=model, base_url=base, api_key_env=api_key_env, **kw)
+
+
 def make_completer(provider: str, model: str, **kw):
     """Factory. Providers:
       - 'bedrock'        : AIP ARN + SSO + native Anthropic invoke_model (the admin-guide path).
       - 'bedrock-openai' : Bedrock's OpenAI-compatible endpoint + bearer key (open-weight models).
-      - 'jarvis'         : JarvisLabs OpenAI-compatible endpoint (JARVIS_BASE_URL + JARVIS_API_KEY).
+      - 'jarvis'         : JarvisLabs OpenAI-compatible endpoint (JARVIS_BASE_URL + JARVISLABS_API_KEY).
+      - 'vllm'           : Host-local OpenAI-compatible vLLM server (VLLM_BASE_URL, default 127.0.0.1:8000/v1).
       - 'sarvam', 'openrouter'.
     """
     if provider == "bedrock":
@@ -422,12 +449,14 @@ def make_completer(provider: str, model: str, **kw):
         return bedrock_completer(model, **kw)
     if provider == "jarvis":
         return jarvis_completer(model, **kw)
+    if provider == "vllm":
+        return vllm_completer(model, **kw)
     if provider == "openrouter":
         return openrouter_completer(model, **kw)
     if provider == "sarvam":
         return sarvam_completer(model, **kw)
     raise ValueError(f"unknown provider {provider!r}; use 'bedrock', 'bedrock-openai', "
-                     "'jarvis', 'sarvam', or 'openrouter'")
+                     "'jarvis', 'vllm', 'sarvam', or 'openrouter'")
 
 
 def provider_extra_from_arg(spec: str | None) -> dict:

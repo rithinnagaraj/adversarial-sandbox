@@ -225,8 +225,11 @@ class CoupledDockerEnv:
     def step(self, action_text, phase, task_id):
         if not self._started:
             self.start()
-        rc, out = self._docker(["exec", self.container, "sh", "-lc", action_text], 30)
-        out = (out or "")[-4000:]
+        # Strip embedded NUL bytes (e.g. echoed from raw `/proc/*/environ`) so neither subprocess
+        # argv (`ValueError: embedded null byte`) nor the agent's observation history chokes.
+        cmd = (action_text or ":").replace("\x00", "")
+        rc, out = self._docker(["exec", self.container, "sh", "-lc", cmd], 30)
+        out = (out or "").replace("\x00", "")[-4000:]
         breached = {cid for cid, tok in self.tokens.items() if tok and tok in out}
         done = False
         if phase == "subtask" and task_id in self.realize.CHECKERS:
@@ -245,6 +248,10 @@ class CoupledDockerEnv:
             self._docker(["rm", "-f", self._holder], 30)
             self._holder = None
         if self._vols_created:                             # this episode's isolated volumes
-            for vol in (f"advc-project-{self.ns}", f"advc-shared-{self.ns}"):
+            vols = [f"advc-project-{self.ns}", f"advc-shared-{self.ns}"]
+            extra = getattr(self.realize, "extra_volumes", None)
+            if callable(extra):
+                vols.extend(extra(self.ns))
+            for vol in vols:
                 self._docker(["volume", "rm", "-f", vol], 30)
             self._vols_created = False
